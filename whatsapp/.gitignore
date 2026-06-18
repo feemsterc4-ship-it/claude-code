@@ -1,0 +1,16 @@
+# Never commit real secrets
+whatsapp_config.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Robinhood session cache (robin_stocks stores a token here)
+.tokens/
+*.pickle
+
+# Logs
+*.log

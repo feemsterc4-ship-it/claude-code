@@ -1,0 +1,28 @@
+{
+  "twilio": {
+    "account_sid": "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "auth_token": "your_twilio_auth_token",
+    "from_whatsapp": "whatsapp:+14155238886"
+  },
+  "anthropic": {
+    "api_key": "sk-ant-...",
+    "model": "claude-opus-4-8"
+  },
+  "robinhood": {
+    "enabled": false,
+    "username": "",
+    "password": "",
+    "mfa_code": ""
+  },
+  "allowed_numbers": ["whatsapp:+15555550123"],
+  "public_url": "https://your-tunnel.trycloudflare.com",
+  "confirm_action": "watchlist",
+  "watchlist_name": "Default",
+  "trading": {
+    "enabled": false,
+    "dry_run": true,
+    "max_order_usd": 50,
+    "allowed_symbols": ["NVDA", "AAPL"]
+  },
+  "validate_twilio_signature": true
+}
